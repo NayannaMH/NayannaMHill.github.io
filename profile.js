@@ -39,11 +39,11 @@ const studentProfile = {
   rpubs: [
     {
       title: "Introduction to R",
-      url: "https://rpubs.com/"
+      url: "https://dream-high-rstudio.org/files/DREAM-High_2026/Introduction/Part1_RStudio_Introduction.html"
     },
     {
       title: "Finding Patterns with Heatmaps",
-      url: "https://rpubs.com/"
+      url: "https://dream-high-rstudio.org/files/DREAM-High_2026/Week1_Learn_R_and_Python/Nayanna-H.---DREAM-High_Intro_to_R_with_Heatmaps.html"
     }
   ],
 
@@ -65,7 +65,7 @@ const studentProfile = {
   github: [
     {
       title: "My GitHub Profile",
-      url: "https://github.com/"
+      url: "https://github.com/NayannaMH"
     }
   ]
 };
