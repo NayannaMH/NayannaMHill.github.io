@@ -11,11 +11,11 @@ If you do not have a link yet, leave that section as an empty list: []
 */
 
 const studentProfile = {
-  name: "Your Name",
+  name: "Nayanna Hill",
 
   tagline: "DREAM-High Scholar | Computational Biology Portfolio",
 
-  bio: "Write a short paragraph about yourself here. You might include your scientific interests, what you hope to learn in DREAM-High, and something you are excited to explore in computational biology.",
+  bio: I am a Student Scholar who is interested in medical sciences. I have always had a dream of working within medicine, being able to help those who are in need. I have a bit of knowledge of when it comes to computational sciences. I am always open to learn more because education never stops. I love learning new things that I can use in my life to help others and just to get to know. I am excited to learn how to find new information and incorporate coding within it. .",
 
   /*
   Optional photo:
